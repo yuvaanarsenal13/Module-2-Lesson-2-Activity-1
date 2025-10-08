@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(241, 11, 11);
+}
+header{
+    background-color: brown;
+}
+nav{
+    background-color: aquamarine;
+}
+#intro{
+    background-color: lightpink; 
+font-family: Arial, Helvetica, sans-serif;
+
+}
+h1{
+    color: mintcream;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer{
+    color: crimson;
+}
